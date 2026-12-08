@@ -1,0 +1,11 @@
+__pycache__/
+.pyc
+.venv/
+.env
+build/
+install/
+log/
+dataset/
+runs/
+.zip
+.pt

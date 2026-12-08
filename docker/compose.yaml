@@ -1,0 +1,37 @@
+services: 
+
+  ros: 
+
+    image: pde3802/ros:jazzy-vision    # new tag: the old image stays usable 
+
+    build: . 
+
+    container_name: ros_dev 
+
+    network_mode: host 
+
+    ipc: host 
+
+    environment: 
+
+      - ROS_DOMAIN_ID=04 
+
+      - DISPLAY=:0                     # draw GUIs (RViz) on the Pi desktop 
+
+      - QT_X11_NO_MITSHM=1 
+
+    volumes: 
+
+      - ~/ros2_ws:/root/ros2_ws 
+
+      - /dev:/dev                      # camera and GPU devices 
+
+      - /tmp/.X11-unix:/tmp/.X11-unix  # X11 socket for GUIs 
+
+    privileged: true                   # lab use only 
+
+    restart: unless-stopped 
+
+    stdin_open: true 
+
+    tty: true 
