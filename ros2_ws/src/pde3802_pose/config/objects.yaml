@@ -1,40 +1,56 @@
-# PDE3802 Assessment 2 - object configuration
-# All distances in METRES. Edit this file, not the Python code.
-
-parent_frame: camera_optical_frame   # TF parent for every object
-smoothing_alpha: 0.6                 # 1.0 = no smoothing, 0.3 = very smooth (more lag)
+# PDE3802 Assessment 2 - object configuration (metres)
+parent_frame: camera_optical_frame
+smoothing_alpha: 0.6
 
 camera:
-  device: 0                          # /dev/video0
+  device: 0
   width: 640
-  height: 480                        # must match the calibration resolution
+  height: 480
   fps: 15
   calib_file: /root/ros2_ws/src/pde3802_pose/config/calib.npz
 
 aruco:
   enabled: true
   dictionary: DICT_5X5_100
-  marker_length_m: 0.050             # measure the BLACK square of YOUR printed marker
-  markers:                           # marker id : TF frame name (must be unique)
-    0: tagged_box
-    1: tagged_book
+  marker_length_m: 0.050
+  markers:
+    0: diary
+    1: blush_box
 
 keypoint_model:
-  enabled: false                     # set true once you have a trained model (Lab 1)
+  enabled: true
   path: /root/ros2_ws/src/pde3802_pose/models/best_ncnn_model
-  imgsz: 416                         # same as used for export
-  conf: 0.5                          # object confidence threshold
-  kpt_conf: 0.5                      # keypoint confidence threshold
-  max_reproj_px: 8.0                 # reject poses with a larger re-projection error
+  imgsz: 416
+  conf: 0.7
+  kpt_conf: 0.5
+  max_reproj_px: 8.0
+  # keypoints: k0 front-BL, k1 front-BR, k2 front-TR, k3 front-TL, k4 back-TL, k5 back-TR
+  # object frame: origin front-bottom-left, x = width, y = depth, z = height
   objects:
-    # class name exactly as in Roboflow : TF frame + 3D keypoints in the SAME
-    # order as your Roboflow skeleton (object frame, metres).
-    mug:
-      frame: mug
+    perfume_box_a:
+      frame: perfume_box_1
       points:
         - [0.000, 0.000, 0.000]
-        - [0.080, 0.000, 0.000]
-        - [0.080, 0.000, 0.095]
-        - [0.000, 0.000, 0.095]
-        - [0.040, 0.040, 0.095]
-        - [0.110, 0.000, 0.050]
+        - [0.115, 0.000, 0.000]
+        - [0.115, 0.000, 0.099]
+        - [0.000, 0.000, 0.099]
+        - [0.000, 0.052, 0.099]
+        - [0.115, 0.052, 0.099]
+    perfume_box_b:
+      frame: perfume_box_2
+      points:
+        - [0.000, 0.000, 0.000]
+        - [0.084, 0.000, 0.000]
+        - [0.084, 0.000, 0.143]
+        - [0.000, 0.000, 0.143]
+        - [0.000, 0.086, 0.143]
+        - [0.084, 0.086, 0.143]
+    watch_box_1:
+      frame: watch_box
+      points:
+        - [0.000, 0.000, 0.000]
+        - [0.071, 0.000, 0.000]
+        - [0.071, 0.000, 0.102]
+        - [0.000, 0.000, 0.102]
+        - [0.000, 0.092, 0.102]
+        - [0.071, 0.092, 0.102]
