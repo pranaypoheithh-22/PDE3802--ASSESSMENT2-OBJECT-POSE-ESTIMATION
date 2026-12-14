@@ -17,7 +17,7 @@ SRC = '/root/ros2_ws/src/pde3802_pose'
 def generate_launch_description():
     config = LaunchConfiguration('config_file')
     rviz = LaunchConfiguration('rviz')
-    rviz_cfg = os.path.join(SRC, 'rviz', 'pose_demo.rviz')
+    rviz_cfg = os.path.join(SRC, 'pose.rviz')
     rviz_args = ['-d', rviz_cfg] if os.path.exists(rviz_cfg) else []
 
     return LaunchDescription([
