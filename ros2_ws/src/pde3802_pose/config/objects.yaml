@@ -21,7 +21,7 @@ keypoint_model:
   enabled: true
   path: /root/ros2_ws/src/pde3802_pose/models/best_ncnn_model
   imgsz: 416
-  conf: 0.7
+  conf: 0.5
   kpt_conf: 0.5
   max_reproj_px: 8.0
   # keypoints: k0 front-BL, k1 front-BR, k2 front-TR, k3 front-TL, k4 back-TL, k5 back-TR
