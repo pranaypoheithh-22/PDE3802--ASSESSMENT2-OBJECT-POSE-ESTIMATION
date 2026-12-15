@@ -352,3 +352,26 @@ We confirm that:
 | Wandana Seetapah | | |
 EOF
 tail -5 README.md
+
+
+## 12. Team contributions
+
+| # | Task | Pranay Poheith | Wandana Seetapah | Details |
+|---|---|---|---|---|
+| 1 | Camera calibration | ✔ | | Chessboard calibration at 640x480, RMS 0.418 px, saved to `calib.npz` |
+| 2 | Measuring objects / `objects.yaml` | ✔ | ✔ | Measured W, D, H of each box and the marker sizes, entered in metres |
+| 3 | ArUco markers | ✔ | ✔ | Printed DICT_5X5_100 IDs 0 and 1, attached to the diary and blush box, tested detection |
+| 4 | Dataset photos | ✔ | ✔ | Captured images of the 3 boxes on the Pi Camera, plus extra photos on 15 Dec |
+| 5 | Roboflow annotation | ✔ | ✔ | Labelled 6 corner keypoints (k0 to k5) per box, then re-annotated the full dataset |
+| 6 | Colab training + NCNN export | ✔ | | Trained YOLO11n-pose (test pose mAP50 0.892), exported to NCNN for the Pi |
+| 7 | Docker / ROS 2 setup on Pi | ✔ | | `ros_dev` container (ROS 2 Jazzy), rviz2 installed, camera access |
+| 8 | ROS node + launch file | ✔ | ✔ | `object_pose_node`, solvePnP, TF publishing, `pose_demo.launch.py` |
+| 9 | RViz setup and fixes | ✔ | | `pose.rviz` config, display/xhost fix |
+| 10 | Live testing + evidence | ✔ | | Tested all 5 objects live, took RViz and terminal screenshots |
+| 11 | README and documentation | | ✔ | Wrote and maintained the README |
+| 12 | Viva slides | ✔ | ✔ | Presentation and demo plan |
+
+Both members committed to the repository throughout the project (see the commit history).
+
+---
+
