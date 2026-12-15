@@ -71,7 +71,7 @@ The system runs on the Raspberry Pi inside the `ros_dev` Docker container.
 
 ```bash
 # 1. Clone the repository on the Pi
-git clone YOUR_LINK
+git clone https://github.com/pranaypoheithh-22/PDE3802--ASSESSMENT2-OBJECT-POSE-ESTIMATION
 cd PDE3802--ASSESSMENT2-OBJECT-POSE-ESTIMATION
 
 # 2. Start the container (already created on our Pi)
