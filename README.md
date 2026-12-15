@@ -314,3 +314,41 @@ Both members committed to the repository throughout the project (see the commit 
 - OpenCV documentation: ArUco detection and `solvePnP`.
 - Ultralytics YOLOv8 pose documentation.
 - ROS 2 Jazzy documentation: tf2 and RViz.
+
+- cd ~/PDE3802--ASSESSMENT2-OBJECT-POSE-ESTIMATION && cat >> README.md <<'EOF'
+
+---
+
+## 14. AI Use Declaration
+
+**Module:** PDE3802 AI in Robotics, Assessment 2 (Object Detection and 3D Pose Estimation with ROS 2)
+**Group:** Pranay Poheith, Wandana Seetapah
+**AI tool used:** Claude (Anthropic)
+**Date:** 15 December 2026
+
+### How we used AI
+
+| # | Area | What the AI did | What we did ourselves |
+|---|---|---|---|
+| 1 | Understanding the brief | Explained the assessment requirements (2 ArUco objects, 3 objects without markers, one TF frame per object, RViz) and the Week 11 material on keypoints and solvePnP. | Read the brief and lecture material, and decided on our objects and approach. |
+| 2 | Keypoint design | Helped us define the 6 corner keypoints (k0 to k5) and their order on each box, and explained why the order must match the 3D model points. | Measured the boxes and annotated every image in Roboflow. |
+| 3 | Annotation errors | Helped us find that the first labels had errors (wrong corner order) and explained how to re-annotate consistently. | Re-annotated the whole dataset ourselves. |
+| 4 | Debugging | Helped interpret error messages and suggested fixes, for example: Docker and camera errors, RViz display errors (`xhost`), file paths, SSH and file transfer, git push. | Ran all commands on our Raspberry Pi, tested the fixes, and confirmed the system worked live. |
+| 5 | Training guidance | Explained the Colab training steps and settings (no flip augmentation, image size, early stopping) and reviewed our training notebook. | Captured the photos, created the Roboflow dataset, ran the training, and evaluated the results. |
+| 6 | Checking requirements | Compared our work with the coursework requirements (README content, commits from all members, evidence, public repository, demo video). | Completed the missing items and made the final decisions. |
+| 7 | Documentation | Drafted the structure and wording of the README from our results, screenshots and contributions table. | Provided all results and screenshots, checked the README and edited it. |
+
+### Declaration
+
+We confirm that:
+
+- AI was used as a support tool, for explanation, debugging and checking, as described above.
+- All data collection, annotation, model training, testing on the Raspberry Pi, and the final live demonstration were carried out by us.
+- We take full responsibility for the work submitted.
+
+| Name | Signature | Date |
+|---|---|---|
+| Pranay Poheith | | |
+| Wandana Seetapah | | |
+EOF
+tail -5 README.md
