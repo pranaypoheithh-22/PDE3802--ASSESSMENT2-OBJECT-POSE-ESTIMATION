@@ -375,3 +375,9 @@ Both members committed to the repository throughout the project (see the commit 
 
 ---
 
+## Demo video
+
+▶️ **Watch the live demo:** https://youtu.be/rLNh7mTzrK0?si=91dX69T4crZoLcpK
+
+The video shows the Raspberry Pi camera detecting all five objects (diary, blush box, perfume box 1, perfume box 2, watch box) and publishing each one's 3D position and orientation as a separate TF frame in RViz. As each object is moved, its frame follows it live.
+
