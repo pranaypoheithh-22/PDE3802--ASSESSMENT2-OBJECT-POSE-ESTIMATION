@@ -2,7 +2,10 @@
 
 **Group:** Pranay Poheith and Wandana Seetapah
 **Module:** PDE3802 AI in Robotics, Middlesex University Mauritius
-**Submission:** 15 December 2026
+**Submission:** 16 December 2026
+**Group members:**
+- Pranay Poheith (M01013276)
+- Wandanahshree Seetapah (M01013587)
 
 This repository contains our system for detecting five objects with a Raspberry Pi and Pi Camera, estimating each object's 3D position and orientation relative to the camera, and publishing one uniquely named TF frame per object to ROS 2 so the objects can be seen moving in RViz.
 
